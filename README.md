@@ -74,6 +74,12 @@ Beginner C++ practice repository featuring [`abdurahman_sulthan.cpp`](https://gi
   <sub><em>Language percentages reflect repository code composition, not personal skill proficiency. Contribution activity is tracked in GitHub's native calendar below.</em></sub>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdulrahman-sulthan-00728141a/">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect with Abdurahman Sulthan on LinkedIn" />
+  </a>
+</p>
+
 ---
 
 <p align="center">
