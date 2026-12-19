@@ -76,7 +76,7 @@ Beginner C++ practice repository featuring [`abdurahman_sulthan.cpp`](https://gi
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdulrahman-sulthan-00728141a/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect with Abdurahman Sulthan on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logoColor=38BDF8&labelColor=1E293B" alt="Connect with Abdurahman Sulthan on LinkedIn" />
   </a>
 </p>
 
