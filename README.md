@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./welcome-banner.png" width="100%" alt="Abdurahman Sulthan — Software Engineering Student at Universiti Teknologi Malaysia (UTM) | A. Al-Sharabi" />
+  <img src="./welcome-banner.png" width="100%" alt="Abdurahman Sulthan — Software Engineering Student at Universiti Teknologi Malaysia (UTM), personal signature A. Al-Sharabi" />
 </p>
 
 ### About Me
@@ -23,35 +23,35 @@ Currently building my foundational skills in programming, databases, and softwar
 **Programming Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=38BDF8" alt="Java — currently learning" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8" alt="C++ — currently learning" />
 </p>
 
 **Databases**
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8" alt="MySQL — currently learning" />
 </p>
 
 **Development Tools**
 
 <p>
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0F172A?style=for-the-badge&logo=vsc&logoColor=38BDF8" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0F172A?style=for-the-badge&logo=vsc&logoColor=38BDF8" alt="Visual Studio Code — development tool" />
+  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git — version control tool" />
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub — code hosting platform" />
 </p>
 
 **Operating Systems**
 
 <p>
-  <img src="https://img.shields.io/badge/Linux%20(Fedora)-0F172A?style=for-the-badge&logo=fedora&logoColor=38BDF8" alt="Linux (Fedora)" />
+  <img src="https://img.shields.io/badge/Linux%20(Fedora)-0F172A?style=for-the-badge&logo=fedora&logoColor=38BDF8" alt="Linux (Fedora) — operating system" />
 </p>
 
 ### Featured Projects
 
 #### [cpp-fundamentals-practice](https://github.com/abdurahman-sulthan/cpp-fundamentals-practice)
 
-Beginner C++ practice repository featuring console I/O (`std::cin` / `std::cout`), basic CGPA conditional branching, and commented control-flow study notes (`switch`, `for`, `while`, `do-while`).
+Beginner C++ practice repository featuring [`abdurahman_sulthan.cpp`](https://github.com/abdurahman-sulthan/cpp-fundamentals-practice/blob/main/abdurahman_sulthan.cpp) — exploring console I/O (`std::cin` / `std::cout`), basic CGPA conditional branching, and commented control-flow study notes (`switch`, `for`, `while`, `do-while`).
 
 - **Technologies:** `C++` · `GCC (g++)` · `Git` · `GitHub`
 - **Status:** In Progress — Beginner Practice Repository
@@ -66,8 +66,8 @@ Beginner C++ practice repository featuring console I/O (`std::cin` / `std::cout`
 ### GitHub Statistics
 
 <p align="center">
-  <img width="400" src="https://github-readme-stats.vercel.app/api?username=abdurahman-sulthan&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B&ring_color=38BDF8" alt="GitHub Stats" />
-  <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurahman-sulthan&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Most Used Languages" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api?username=abdurahman-sulthan&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&border_color=1E293B&ring_color=38BDF8" alt="GitHub statistics summary for Abdurahman Sulthan" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdurahman-sulthan&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Most used programming languages across Abdurahman Sulthan's public repositories" />
 </p>
 
 <p align="center">
